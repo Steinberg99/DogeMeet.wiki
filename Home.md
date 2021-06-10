@@ -1,7 +1,7 @@
 Welcome to the DogeMeet wiki! Here you can find an overview of the process and documentation of this two week project.
 
 <!-- TABLE OF CONTENTS -->
-<details open="open">
+<details open="closed">
   <summary>Quick overview of who did what</summary>
   <ol>
     <li>
