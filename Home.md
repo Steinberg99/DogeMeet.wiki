@@ -2,19 +2,16 @@ Welcome to the DogeMeet wiki! Here you can find an overview of the process and d
 
 <!-- TABLE OF CONTENTS -->
 <details open="open">
-  <summary>Table of Contents</summary>
+  <summary>Quick overview of who did what</summary>
   <ol>
     <li>
-      <a href="#about-the-project">Profiel bewerken</a>
+      <p>Shakira</p>
       <ul>
-        <li><a href="">De</a></li>
+        <li><a href="">Profiel bewerken</a></li>
       </ul>
       <ul>
-        <li><a href="">Bronnen</a></li>
+        <li><a href="">Hashing passwords</a></li>
       </ul>
     </li>
-    <li>
-      <a href="#">Getting Started</a>
-      <ul>
   </ol>
 </details>
