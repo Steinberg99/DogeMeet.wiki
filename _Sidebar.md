@@ -12,12 +12,12 @@
 
 ## Profiel en hond aanmaken
 
-* [feature]()
-* [multer]()
+* [Over feature]()
+* [Multer]()
 
 ## Email verzenden
 
-* [nodemailer]()
+* [Nodemailer]()
 * [OAuth authentication]()
 
 ## Server-side
