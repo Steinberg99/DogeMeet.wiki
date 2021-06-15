@@ -12,6 +12,8 @@
 
 ## Profiel en hond aanmaken
 
+## Email verzenden
+
 ## Server-side
 
 * [Templating engine]()
