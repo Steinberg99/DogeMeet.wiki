@@ -24,4 +24,3 @@
 - [Node-mailer](https://github.com/Steinberg99/DogeMeet/wiki/Node-mailer)
 - [Real time data](https://github.com/Steinberg99/DogeMeet/wiki/Real-time-data)
 - [Sass](https://github.com/Steinberg99/DogeMeet/wiki/Sass)
-- [Relational database](https://github.com/Steinberg99/DogeMeet/wiki/Relational-database)
