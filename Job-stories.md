@@ -3,6 +3,8 @@
 Voor de features op de [vorige pagina](https://github.com/Steinberg99/DogeMeet/wiki/Concept) hebben we een aantal job stories geschreven.
 
 ### Profiel en doggo aanmaken
+- Wanneer ik de app gebruik wil ik een eigen profiel kunnen aanmaken om mijn gegevens terug te zien.
+- Wanneer ik de app gebruik wil ik binnen in mijn eigen profiel ook een profiel voor mijn hond kunnen aanmaken zodat ik de juiste informatie kan tonen naar andere gebruikers. 
 
 ### Profiel bewerken
 
