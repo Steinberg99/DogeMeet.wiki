@@ -1,1 +1,5 @@
-Welcome to the DogeMeet wiki! Here you can find an overview of the process and documentation of this two week project.
+Welkom bij de wiki van DogeMeet! Hier kan je het process en de progressie van ons project vinden. Snuffel eens rond en kijk hoe wij DogeMeet een werkelijkheid hebben gemaakt. 
+
+Groetjes, 
+
+Stein, Mark, Shakira en Natascha
