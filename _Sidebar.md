@@ -1,4 +1,4 @@
-## 🐶 Concept en design
+## Concept en design
 
 * [Concept](https://github.com/Steinberg99/DogeMeet/wiki/concept)
 * [Job stories](https://github.com/Steinberg99/DogeMeet/wiki/job-stories)
