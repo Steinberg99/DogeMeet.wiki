@@ -18,7 +18,7 @@
 * [Code standards](https://github.com/Steinberg99/DogeMeet/wiki/code-standards)
 
 ## Topics
-* [Hashing passwords](https://github.com/Steinberg99/DogeMeet/wiki/Hashing-passwords)
+* [Hashing passwords](https://github.com/Steinberg99/DogeMeet/wiki/hashing-passwords)
 * [Node-mailer]()
 * [Real time data]()
 * [Sass]()
