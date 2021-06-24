@@ -12,7 +12,18 @@ De feature begint met het invoeren van gegevens van de gebruiker. Dit blijft bep
 
 ## Hoe werkt het?
 
-Voor het aanmaken van een profiel maak ik gebruik van de InsertOne en UpdateOne. De gegevens worden gelijk naar de database geupload. Om de foto's te uploaden maak ik gebruik van de Multer package. 
-
-
-
+### Stap 1.
+De eerste stap is om een gebruikersprofiel aan te maken en dit toe te voegen aan de database. Omdat wij geen gebruik maken van sessions heb ik handmatig een id toegevoegd die wij later kunnen ophalen om andere data aan de gebruikersprofielen te kunnen toevoegen. We beginnen eerst met aanmaken van een id, de ingevoerde naam, email en wachtwoord. Dit wachtwoord wordt dan gehasht door een andere teamlid. Nadat de gebruiker op 'verder' drukt wordt er een email verstuurd via node-mailer (zie topic) met een bevestiging van de naam, email en wachtwoord van de gebruiker.
+### Stap 2.
+De tweede stap is het toevoegen van een profielfoto voor de gebruiker. Dit kan via de module Multer. Na het toevoegen van de foto hebben we alle gegevens die we nodig hebben voor de gebruiker zelf.
+### Stap 3.
+De derde stap is het toevoegen van het hondenprofiel. Dit is gekoppeld aan het gebruikersprofiel zodat de gebruiker een overzicht heeft over zijn hond. In deze stap voegen wij een aantal gegevens toe:
+- De naam van de hond
+- De leeftijd van de hond
+- Het ras
+- De vibe (persoonlijkheid) van het hond. Is je hond cute, fluffy, chubby, relaxed etc.
+- De locaties waar je hond van houdt. Is hij/zij meer een parkliefhebber of het strand? Zo kan je uit een aantal opties kiezen.
+### Stap 4.
+De laatste stap is het toevoegen van een leuke foto van je hond. Je kan niet matchen zonder een foto toch? Dit wordt uiteindelijk ook toegevoegd aan het hondenprofiel.
+### Stap 5.
+In de laatste stap van mijn feature krijg je een overzicht met de ingevulde gegevens van zowel de gebruiker als de hond. Zo kan je alle gegevens nog dubbelchecken voordat je begint met het matchen van honden. Je hebt de optie om je gegevens nog te wijzigen of om op te slaan.
