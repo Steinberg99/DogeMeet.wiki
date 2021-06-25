@@ -164,5 +164,9 @@ input(type='text' name='name' value=dogInfo.name)
 
 ### Bronnen
 _1. db.collection.insertOne() — MongoDB Manual. (z.d.). Mongodb. Geraadpleegd op 20 juni 2021, van https://docs.mongodb.com/manual/reference/method/db.collection.insertOne/_
+
 _2. db.collection.findOne() — MongoDB Manual. (z.d.). Mongodb. Geraadpleegd op 20 juni 2021, van https://docs.mongodb.com/manual/reference/method/db.collection.findOne/_
+
 _3. npm: multer. (2019, 16 juli). Npm. https://www.npmjs.com/package/multer_
+
+_4. Traversy Media. (2017, 16 oktober). Node.js Image Uploading With Multer [Video]. YouTube. https://www.youtube.com/watch?v=9Qzmri1WaaE_
