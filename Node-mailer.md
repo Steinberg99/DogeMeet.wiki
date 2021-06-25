@@ -6,7 +6,7 @@ Voor het vak back-end heb ik gekozen voor de onderstaande topic:
 | You can use node-mailer to send e-mails to users. For example, when they are trying to log in. |
 
 ### Implementatie
-In dit project wil ik nodemailer gaan gebruiken in combinatie met [mijn feature](komtnog), het aanmaken van profielen. Nadat de gebruiker zijn naam, email en wachtwoord heeft gestuurd, krijgt de gebruiker een mail binnen met de ingevoerde gegevens zodat de gebruiker deze later kan terug zien.
+In dit project wil ik nodemailer gaan gebruiken in combinatie met feature, het aanmaken van profielen. Nadat de gebruiker zijn naam, email en wachtwoord heeft gestuurd, krijgt de gebruiker een mail binnen met de ingevoerde gegevens zodat de gebruiker deze later kan terug zien.
 
 # Node-mailer
 Nodemailer is een node.js module waarbij je emails kan verzenden vanaf jouw eigen server. Het fijne aan nodemailer is dat je het kan toepassen op verschillende manieren in je project. Denk aan het sturen van een email na registratie, een bevestigingsmail, een mail nadat je een formulier hebt opgestuurd, nieuwsbrieven, wachtwoord wijzigen en noem maar op. 
