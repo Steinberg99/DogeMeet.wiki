@@ -37,7 +37,7 @@ Als je wel gebruik maakt van OAuth ziet het transporter object er iets anders ui
 
 Het tweede deel van nodemailer is het maken van je email. Wat wil je hier in zetten? Nodemailer heeft verschillende opties die je kan gebruiken in je email. Je kunt ze vinden op [message configuration](https://nodemailer.com/message/) van de nodemailer documentatie. 
 ```
-var mailOptions = {
+const mailOptions = {
   from: "sender@server.com", // email afzender
   to: "receiver@sender.com", // email ontvanger
   subject: "Message title", // Het onderwerp
